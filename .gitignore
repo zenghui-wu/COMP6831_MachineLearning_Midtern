@@ -7,7 +7,4 @@ submissions
 svm_process
 Final Project
 places_selected
-hog_features.npy
-hog_labels.npy
-resnet18_features.npy
-scene_labels.npy
+Final
