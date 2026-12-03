@@ -1,5 +1,8 @@
 home-credit-default-risk
 __pycache__/
 *.py[cod]
-places_selected
-Final
+lr_process
+processed
+submissions
+svm_process
+Final Project
