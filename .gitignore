@@ -8,3 +8,6 @@ svm_process
 Final Project
 places_selected
 Final
+places_selected.zip
+feature_cache
+best_cnn_model.pt
